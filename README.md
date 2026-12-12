@@ -16,6 +16,7 @@ An end-to-end data project built on public clinical trial records from ClinicalT
 | Overview | Sponsors and geography | Phases and outcomes |
 |---|---|---|
 | ![Overview](dashboard/Screenshots/page1_overview.png) | ![Sponsors](dashboard/Screenshots/page2_sponsors.png) | ![Phases](dashboard/Screenshots/page3_phases.png) |
+
 The Power BI file is `dashboard/clinical_trials.pbix`.
 
 ## Pipeline
